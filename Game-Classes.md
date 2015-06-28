@@ -7,3 +7,5 @@ The classes Written so far are:
 ###WorldArea###
 
 ###Player### 
+
+This is the most complex class as It house animations.
