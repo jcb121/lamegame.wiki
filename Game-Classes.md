@@ -2,7 +2,7 @@ The classes Written so far are:
 
 ###Tool###
 
-this class is used for weapons
+this class is used for weapons in hand
 
 ###WorldProp###
 
@@ -33,4 +33,4 @@ this is a rectangular area of the map
 
 ###Player
 
-This is the most complex class as It house animations.
+This is the most complex class as It houses animations.
