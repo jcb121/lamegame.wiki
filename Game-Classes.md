@@ -8,6 +8,28 @@ this class is used for weapons
 
 this is used for game objects, possibly backgrounds also
 
+`var pistolWorldProps = {
+		image:"images/pistolWorld.png",
+		width:32,
+		height:32,
+		bearing:45,
+		collectable:true,
+		collisions:{
+			player:function(player){
+				
+				var pistol1handed = new tool(pistol1handedProps);
+				var pistol2handed = new tool(pistol2handedProps);
+				
+				pistol1handed.parent = player;
+				pistol2handed.parent = player;
+				
+				player.inventory.push( pistol1handed );
+				player.inventory.push( pistol2handed );
+			}
+		},
+	};`
+
+
 ###WorldArea###
 
 this is a rectangular area of the map
