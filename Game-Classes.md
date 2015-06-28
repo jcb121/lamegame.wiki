@@ -9,20 +9,17 @@ this class is used for weapons
 this is used for game objects, possibly backgrounds also
 
 `var pistolWorldProps = {
-		image:"images/pistolWorld.png",
-		width:32,
-		height:32,
-		bearing:45,
-		collectable:true,
+		image:"PathtToImage.png",
+		width:32, //drawn size,
+		height:32, //drawn size,
+		bearing:45, //bearing from north
+		collectable:true, //does it go into the inventory?
 		collisions:{
-			player:function(player){
-				
+			player:function(player){	
 				var pistol1handed = new tool(pistol1handedProps);
 				var pistol2handed = new tool(pistol2handedProps);
-				
 				pistol1handed.parent = player;
 				pistol2handed.parent = player;
-				
 				player.inventory.push( pistol1handed );
 				player.inventory.push( pistol2handed );
 			}
