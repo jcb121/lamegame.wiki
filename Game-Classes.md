@@ -12,6 +12,6 @@ this is used for game objects, possibly backgrounds also
 
 this is a rectangular area of the map
 
-###Player### 
+###Player
 
 This is the most complex class as It house animations.
