@@ -6,4 +6,4 @@ The classes Written so far are:
 
 ###WorldArea###
 
-###player### 
+###Player### 
